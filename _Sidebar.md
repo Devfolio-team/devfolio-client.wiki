@@ -24,8 +24,8 @@
 ## Convention
 [코딩 컨벤션](https://github.com/Devfolio-team/Devfolio_Client/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [스크럼 규칙]()  
-[Git commit 규칙](https://github.com/Devfolio-team/Devfolio_Client/wiki/github-%EC%BB%A4%EB%B0%8B%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)  
-[Git Branch 전략]()  
+[git commit 규칙](https://github.com/Devfolio-team/Devfolio_Client/wiki/github-%EC%BB%A4%EB%B0%8B%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)  
+[git flow branch 전략](https://github.com/Devfolio-team/Devfolio_Client/wiki/git-flow-branch-%EC%A0%84%EB%9E%B5)  
 
 ## [기술스택](https://github.com/HaJunRyu/movieFinder/wiki/Development-Rules)
 
