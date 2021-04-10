@@ -3,6 +3,7 @@
 ## [Product Backlog](https://docs.google.com/spreadsheets/d/10SEPuS2a_rcmtPKBQFNbGwb0OCBe7B9YpkzsLATbKeo/edit?usp=sharing){:target="_blank"}
 
 [이동](https://www.naver.com){:target="_blank"}
+<a href="http://www.google.co.kr" target="_blank">구글</a>
 
 ## 규칙
 [코딩 컨벤션](https://github.com/HaJunRyu/movieFinder/wiki/Development-Rules)
