@@ -22,7 +22,7 @@
 </details>
 
 <details>
-    <summary>🧑🏻‍💻 주간 스프린트 회의 및 회고록</summary>
+    <summary>🧑🏻‍💻 주간 스프린트 회의 및 회고록</summary>  
 
 - [Week1]()
 - [Week2]()
