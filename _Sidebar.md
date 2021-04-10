@@ -3,7 +3,7 @@
 ## [Product Backlog](https://docs.google.com/spreadsheets/d/10SEPuS2a_rcmtPKBQFNbGwb0OCBe7B9YpkzsLATbKeo/edit?usp=sharing)
 
 ## 규칙
-[코딩 컨벤션](https://github.com/HaJunRyu/movieFinder/wiki/Development-Rules)  
+[코딩 컨벤션](https://github.com/Devfolio-team/Devfolio_Client/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [스크럼 규칙](https://github.com/HaJunRyu/movieFinder/wiki/Development-Rules)  
 [Git commit 규칙](https://github.com/Devfolio-team/Devfolio_Client/wiki/github-%EC%BB%A4%EB%B0%8B%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [Git Branch 전략](https://github.com/HaJunRyu/movieFinder/wiki/Development-Rules)  
