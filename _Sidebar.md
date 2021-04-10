@@ -7,7 +7,7 @@
     <summary> 🗣 Daily Scrum </summary>
     <details>
         <summary> Week1 </summary>
-            - [4월 10일 토요일]()
+- [4월 10일 토요일]()
     </details>
 </details>
 
