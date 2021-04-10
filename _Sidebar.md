@@ -5,12 +5,15 @@
 ## Progress
 <details>
     <summary> 🗣 Daily Scrum </summary>
-<details>
-    <summary> Week1 </summary>
+    <details>
+        <summary> Week1 </summary>
 
-- [4월 10일 토요일](https://velog.io/@colorful-stars/Velog%EC%9D%98-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4Markdown)
+            - [4월 10일 토요일](https://velog.io/@colorful-stars/Velog%EC%9D%98-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4Markdown)
 
-</details>
+    </details>
+    <details>
+        <summary> Week2 </summary>
+    </details>
 </details>
 
 ## Convention
