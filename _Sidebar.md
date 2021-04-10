@@ -4,7 +4,7 @@
 
 ## Progress
 <details>
-    <summary> 🗣 Daily Scrum </summary>
+    <summary> 🗣 데일리 스크럼 </summary>
     <details>
         <summary> Week1 </summary>
 
@@ -19,6 +19,15 @@
     <details>
         <summary> Week3 </summary>
     </details>
+</details>
+
+<details>
+    <summary>🧑🏻‍💻 주간 스프린트 회의 및 회고록</summary>
+
+- [Week1]()
+- [Week2]()
+- [Week3]()
+
 </details>
 
 ## Convention
