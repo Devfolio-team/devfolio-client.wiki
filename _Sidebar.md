@@ -2,6 +2,8 @@
 
 ## [Product Backlog](https://docs.google.com/spreadsheets/d/10SEPuS2a_rcmtPKBQFNbGwb0OCBe7B9YpkzsLATbKeo/edit?usp=sharing)
 
+## [Database Flow](https://github.com/Devfolio-team/Devfolio-Client/wiki/Database-Flow)
+
 ## Progress
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
