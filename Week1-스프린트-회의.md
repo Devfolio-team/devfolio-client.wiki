@@ -13,7 +13,7 @@
 
 스타일드 컴포넌트를 쓸때 이벤트 등록은 attrs함수 내부에서 props를 받아 지정해준다.
 
-라이브러리 관련
+라이브러리 관련.  
 스크롤(React-scroll-parallax, React-reveal), 폼(formik), 데이트피커(Toast UI), 에디터(Toast UI), 애니메이션 관련(framer motion)
 
 이번 프로젝트에서 가장 중요시 생각 or 이루고 싶은것
