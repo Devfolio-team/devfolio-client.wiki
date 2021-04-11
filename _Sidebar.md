@@ -2,7 +2,7 @@
 
 ## [Product Backlog](https://docs.google.com/spreadsheets/d/10SEPuS2a_rcmtPKBQFNbGwb0OCBe7B9YpkzsLATbKeo/edit?usp=sharing)
 
-## [Database Flow](https://github.com/Devfolio-team/Devfolio-Client/wiki/Database-Flow)
+## [Database Flow](https://github.com/Devfolio-team/Devfolio-Client/wiki/Database--Entity-Relation-Diagram)
 
 ## Progress
 <details>
