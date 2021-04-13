@@ -13,7 +13,7 @@
 - [4월 10일 토요일](https://velog.io/@colorful-stars/Velog%EC%9D%98-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4Markdown)
 - [4월 11일 일요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [4월 12일 월요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-4%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
-- [4월 13일 화요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [4월 13일 화요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-4%EC%9B%94-13%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 
 
     </details>
