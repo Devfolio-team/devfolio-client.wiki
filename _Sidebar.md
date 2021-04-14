@@ -4,6 +4,8 @@
 
 ## [Database Flow](https://github.com/Devfolio-team/Devfolio-Client/wiki/Database--Entity-Relation-Diagram)
 
+## [기획서](https://docs.google.com/presentation/d/1QfXbWsFZnXHtyrkAZECMmUjZHxkc5raDWLnldeVl-Lw/edit?usp=sharing)
+
 ## Progress
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
