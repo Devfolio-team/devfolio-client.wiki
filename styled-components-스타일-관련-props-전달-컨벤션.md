@@ -1,3 +1,16 @@
+스타일드 컴포넌트내에 props를 전달할때는 $을 붙혀서 사용해줍니다.
+하지만 컴포넌트를 밖에서 사용할때는 $빼서 사용할 수 있게끔 설계해줍니다.
+
+간단 예시
+```javascript
+const MyComponent = ({ width, onClick, ...restProps }) => {
+  // onClick은 스타일 관련된 props가 아니기 때문에 달러표시($)를 붙히지 않습니다.
+  // width는 스타일 관련된 props이기 때문에 달러표시($)를 붙혀줍니다.
+  return <StyledMyComponent $width={width} onClick={onClick} {...restProps} />
+}
+```  
+
+상세 예시  
 ```javascript
 const StyledAnchor = styled.a`
   ${({ $display, $color, $fontSize, $margin, $padding, $width, $height }) => css`
