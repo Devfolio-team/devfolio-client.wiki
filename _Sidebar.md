@@ -9,8 +9,6 @@
 ## Progress
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
-    <details>
-        <summary> Week1 </summary>
 
 - [4월 11일 일요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [4월 12일 월요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
@@ -18,16 +16,6 @@
 - [4월 14일 수요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [4월 15일 목요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 
-
-    </details>
-
-    <details>
-        <summary> Week2 </summary>
-    </details>
-
-    <details>
-        <summary> Week3 </summary>
-    </details>
 </details>
 
 <details>
