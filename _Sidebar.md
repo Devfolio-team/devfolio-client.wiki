@@ -32,6 +32,7 @@
 - [git commit 규칙](https://github.com/Devfolio-team/Devfolio_Client/wiki/github-%EC%BB%A4%EB%B0%8B%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 - [git flow branch 전략](https://github.com/Devfolio-team/Devfolio_Client/wiki/git-flow-branch-%EC%A0%84%EB%9E%B5) 
 - [코딩 컨벤션](https://github.com/Devfolio-team/Devfolio_Client/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
+- [스타일드 컴포넌트](https://github.com/Devfolio-team/Devfolio-Client/wiki/styled-components-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B4%80%EB%A0%A8-props-%EC%A0%84%EB%8B%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [스크럼 규칙]()  
 
 ## [기술스택]()
