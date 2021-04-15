@@ -3,6 +3,7 @@
 
 간단 예시
 ```javascript
+// 컴포넌트를 외부에서 사용할땐 달러표시($)없이 사용하려고 하기때문에 props를 받아올땐 모두 달러표시($)를 붙히지 않습니다.
 const MyComponent = ({ width, onClick, ...restProps }) => {
   // onClick은 스타일 관련된 props가 아니기 때문에 달러표시($)를 붙히지 않습니다.
   // width는 스타일 관련된 props이기 때문에 달러표시($)를 붙혀줍니다.
