@@ -11,6 +11,18 @@ const MyComponent = ({ width, onClick, ...restProps }) => {
 }
 ```  
 
+추가로 styled-component에서 props를 조회할때 css함수를 이용하여 구조분해 할당 후 사용해줍니다. 
+간단 예시  
+```javascript
+const StyledAnchor = styled.a`
+  ${({ $display, $color, $fontSize }) => css`
+    display: ${$display};
+    color: ${$color};
+    font-size: ${$fontSize}rem;
+  `}
+`;
+```
+
 상세 예시  
 ```javascript
 const StyledAnchor = styled.a`
