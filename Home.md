@@ -18,7 +18,7 @@
 
 ## 주간 스프린트 회의
 - [Week1](https://github.com/Devfolio-team/Devfolio_Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
-- [Week2]()
+- [Week2](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 - [Week3]()
 
 ## 주간 스프린트 회고
