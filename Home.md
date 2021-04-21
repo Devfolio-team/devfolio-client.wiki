@@ -5,9 +5,9 @@
 ## Devfolio 프로젝트의 구성원
 - [류하준(HajunRyu)](https://github.com/HaJunRyu)
 - [신봉철(Bcroun)](https://github.com/bcround)
-- [최수혁(choisuhyeok1255)](https://github.com/choisuhyeok1255)
+- [최수혁(choisuhyeok1255)](https://github.com/choisuhyeok1255)  
 
-## [backend API 명세](https://documenter.getpostman.com/view/14334640/TzJuBdik#15f68764-6186-4364-888f-65487d5713ac)
+## [backend API 명세](https://documenter.getpostman.com/view/14334640/TzJuBdik#15f68764-6186-4364-888f-65487d5713ac)  
 
 ## 데일리스크럼
 
