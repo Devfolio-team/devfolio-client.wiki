@@ -6,6 +6,8 @@
 
 ## [기획서](https://docs.google.com/presentation/d/1QfXbWsFZnXHtyrkAZECMmUjZHxkc5raDWLnldeVl-Lw/edit?usp=sharing)
 
+## [backend API 명세](https://documenter.getpostman.com/view/14334640/TzJuBdik#15f68764-6186-4364-888f-65487d5713ac)  
+
 ## Progress
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
