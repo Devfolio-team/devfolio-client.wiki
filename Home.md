@@ -5,7 +5,7 @@
 ## Devfolio 프로젝트의 구성원
 | [류하준(HajunRyu)](https://github.com/HaJunRyu) | [신봉철(Bcroun)](https://github.com/bcround) | [최수혁(choisuhyeok1255)](https://github.com/choisuhyeok1255) |
 |:---:|:---:|:---:|
-| ![류하준의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?s=400&u=be73386e1daf3ba597dbe9566e9a7f3e7f1f5f1d&v=4) | ![신봉철의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![최수혁의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
+| ![류하준의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?s=400&u=89234a291d0162eefc159c4e57020a06c5597002&v=4) | ![신봉철의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![최수혁의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
 
 ## 데일리스크럼
 
