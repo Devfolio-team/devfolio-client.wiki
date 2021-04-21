@@ -17,9 +17,9 @@
 | 25 | 26 | 27 | 28 | 29 | 30 |  |
 
 ## 주간 스프린트 회의
-- [Week1](https://github.com/Devfolio-team/Devfolio_Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
-- [Week2](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
-- [Week3]()
+| Week1 | Week2 | Week3 |
+|:---:|:---:|:---:|
+| [4월 12일 ~ 4월 16일](https://github.com/Devfolio-team/Devfolio_Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [4월 19일 ~ 4월 23일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | 4월 26일 ~ 4월 30일 |
 
 ## 주간 스프린트 회고
 - [Week1](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
