@@ -7,8 +7,6 @@
 |:---:|:---:|:---:|
 | ![류하준의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?v=4) | ![신봉철의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![최수혁의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
 
-## [backend API 명세](https://documenter.getpostman.com/view/14334640/TzJuBdik#15f68764-6186-4364-888f-65487d5713ac)  
-
 ## 데일리스크럼
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
