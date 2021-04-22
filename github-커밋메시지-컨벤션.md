@@ -16,5 +16,6 @@
 
 - Modify : 코드 변경. 
 
-- Merge : pull 과정 중 현재 commit과 자동병합이 일어날때 필수적으로 적어줘야하는 commit에 적어줌.
+- Merge : pull 과정 중 현재 commit과 자동병합이 일어날때 필수적으로 적어줘야하는 commit에 적어줌.  
+
 - Build : 새로운 라이브러리 혹은 패키지 설치. 
