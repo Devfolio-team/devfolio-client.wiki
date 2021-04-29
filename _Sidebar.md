@@ -28,6 +28,7 @@
 - [4월 26일 월요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [4월 27일 화요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [4월 28일 수요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [4월 29일 목요일](https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-04%EC%9B%94-29%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 
 </details>
 
