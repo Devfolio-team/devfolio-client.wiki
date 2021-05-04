@@ -33,11 +33,20 @@
 </details>
 
 <details>
-    <summary>🧑🏻‍💻 주간 스프린트 회의 및 회고록</summary>  
+    <summary>🙋‍♂️ 주간 스프린트 회의</summary>  
 
-- [Week1]()
-- [Week2]()
-- [Week3]()
+- [Week1](https://github.com/Devfolio-team/Devfolio_Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [Week2](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [Week3](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+
+</details>
+
+<details>
+    <summary>🤦‍♂️ 주간 스프린트 회고</summary>  
+
+- [Week1](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [Week2](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [Week3](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
@@ -47,6 +56,3 @@
 - [git flow branch 전략](https://github.com/Devfolio-team/Devfolio_Client/wiki/git-flow-branch-%EC%A0%84%EB%9E%B5) 
 - [코딩 컨벤션](https://github.com/Devfolio-team/Devfolio_Client/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 - [styled components 스타일 관련 props 전달 컨벤션](https://github.com/Devfolio-team/Devfolio-Client/wiki/styled-components-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B4%80%EB%A0%A8-props-%EC%A0%84%EB%8B%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [스크럼 규칙]()  
-
-## [기술스택]()
