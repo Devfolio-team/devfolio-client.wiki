@@ -32,10 +32,10 @@ Devfolio프로젝트의 wiki페이지에 오신걸 환영합니다 🤗
 
 ## 주간 스프린트 회의
 | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | [4월 12일 ~ 4월 16일](https://github.com/Devfolio-team/Devfolio_Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [4월 19일 ~ 4월 23일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [4월 26일 ~ 4월 30일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [5월 7일 ~ 5월 14일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [5월 15일 ~ 5월 21일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98) | [5월 24일 ~ 5월 28일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 ## 주간 스프린트 회고
 | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | [4월 12일 ~ 4월 16일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0) | [4월 19일 ~ 4월 23일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0) | [4월 26일 ~ 4월 30일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0) | [5월 7일 ~ 5월 14일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0) | [5월 15일 ~ 5월 21일](https://github.com/Devfolio-team/Devfolio-Client/wiki/Week5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0) | 5월 24일 ~ 5월 28일
