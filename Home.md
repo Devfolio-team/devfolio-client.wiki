@@ -6,7 +6,8 @@ Devfolio프로젝트의 wiki페이지에 오신걸 환영합니다 🤗
 | [류하준(HajunRyu)](https://github.com/HaJunRyu) | [신봉철(Bcroun)](https://github.com/bcround) | [최수혁(choisuhyeok1255)](https://github.com/choisuhyeok1255) |
 |:---:|:---:|:---:|
 | ![류하준의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?v=4) | ![신봉철의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![최수혁의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
-## 데일리스크럼
+
+## 데일리 스크럼
 
 ### 4월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
